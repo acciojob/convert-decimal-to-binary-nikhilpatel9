@@ -7,6 +7,7 @@ function decimalToBinary(num) {
 		num=Math.floor(num/2);
 		
 	}
+	if(s.length==0) return "0";
 	return s;
 }
 const num = parseInt(prompt("Enter a number."));
